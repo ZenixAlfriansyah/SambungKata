@@ -1,0 +1,29 @@
+local text = [[
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚔ BATTLE MODE ⚔
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[ COUNTER UNIT ]
+XENIN • XENON • XILOFON • XIAOMI
+
+[ ATTACK FORCE ]
+BODREX • INDEX • KOMIX • APTERIX
+AFRAMAX • ANNEX • ADDAX • BORDEAUX
+BOMBYX • CHALCOCORYX • COIX • CARONX
+DONAX • ECHINOSOREX • FOREX
+GALLIEREX • HELIX • HYSTRIX
+LEX • LUX • PHOENIX • SPHINX • YANDEX
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status : READY TO DEPLOY
+Mode   : FULL POWER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Creator
+Tiktok   : kenzylynx_
+Telegram : @ZenixStoreOfc
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+]]
+
+print(text)
